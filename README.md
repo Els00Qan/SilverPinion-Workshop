@@ -15,7 +15,7 @@
 | GitHub Raw（主源） | `https://raw.githubusercontent.com/Els00Qan/SilverPinion-Workshop/main/index.json` |
 | jsDelivr（备用源） | `https://cdn.jsdelivr.net/gh/Els00Qan/SilverPinion-Workshop@main/index.json` |
 
-客户端按 `workshop_client.DEFAULT_MIRRORS` 的顺序尝试镜像；全部失败时，如果本机已有缓存（`logs/workshop_cache.json`），会自动进入离线模式。
+客户端默认按 `workshop_client.DEFAULT_MIRRORS` 的顺序尝试上面两个镜像；全部失败时，如果本机已有缓存（运行目录下的 `workshop_cache.json`，通常是 `runtime/workshop_cache.json`），会自动进入离线模式。父页面仍可通过 `workshop_mirrors` 覆盖镜像列表。
 
 > jsDelivr 对 `@main` 引用有缓存，更新可能延迟；主源始终以 GitHub `main` 的最新提交为准。
 
