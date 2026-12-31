@@ -1,0 +1,33 @@
+{
+  "id": "starter-detective",
+  "title": "入门循环 · 侦探 · 汀思黎",
+  "author": "发条雀 · SilverPinion",
+  "tags": [
+    "入门",
+    "四人循环",
+    "官方模板"
+  ],
+  "version": "1.0.0",
+  "updated_at": "2026-12-31",
+  "description": "侦探队四人入门循环：雾宁、汀思黎、考狄莱、馨西亚二世依次出手，适合先熟悉切人节奏。 编队：雾宁 / 汀思黎 / 考狄莱 / 馨西亚二世。",
+  "payload": {
+    "version": 3,
+    "entry": "switch(1001)",
+    "opener": 0,
+    "roles": {
+      "1001": {
+        "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1509)"
+      },
+      "1509": {
+        "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1011)"
+      },
+      "1011": {
+        "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1505)"
+      },
+      "1505": {
+        "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1001)"
+      }
+    },
+    "name": "入门循环 · 侦探 · 汀思黎"
+  }
+}

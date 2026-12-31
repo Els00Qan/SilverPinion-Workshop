@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-31T03:58:58Z",
+  "count": 3,
+  "items": [
+    {
+      "id": "starter-cinderella",
+      "title": "入门循环 · 灰姑娘 · 库拉蒂",
+      "author": "发条雀 · SilverPinion",
+      "roles": [
+        "1501",
+        "1011",
+        "1505",
+        "1502"
+      ],
+      "tags": [
+        "入门",
+        "四人循环",
+        "官方模板"
+      ],
+      "version": "1.0.0",
+      "updated_at": "2026-12-31",
+      "sha256": "5dc1984e7b783e1abeb67231fe6de2ec020d53ec6969d8cfeb4fe3cae920f087",
+      "source_type": "native",
+      "description": "灰姑娘队四人入门循环：每位角色在技能与绝技亮起时优先释放，再接两次普攻并切到下一位。 编队：厄什栗 / 考狄莱 / 馨西亚二世 / 库拉蒂。",
+      "payload": {
+        "version": 3,
+        "entry": "switch(1501)",
+        "opener": 0,
+        "roles": {
+          "1501": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1011)"
+          },
+          "1011": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1505)"
+          },
+          "1505": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1502)"
+          },
+          "1502": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1501)"
+          }
+        },
+        "name": "入门循环 · 灰姑娘 · 库拉蒂"
+      }
+    },
+    {
+      "id": "starter-detective",
+      "title": "入门循环 · 侦探 · 汀思黎",
+      "author": "发条雀 · SilverPinion",
+      "roles": [
+        "1001",
+        "1509",
+        "1011",
+        "1505"
+      ],
+      "tags": [
+        "入门",
+        "四人循环",
+        "官方模板"
+      ],
+      "version": "1.0.0",
+      "updated_at": "2026-12-31",
+      "sha256": "6b6a4c5aff1bf0d820adbb14fe526844c7b98d04b94bb0114b140326f12be165",
+      "source_type": "native",
+      "description": "侦探队四人入门循环：雾宁、汀思黎、考狄莱、馨西亚二世依次出手，适合先熟悉切人节奏。 编队：雾宁 / 汀思黎 / 考狄莱 / 馨西亚二世。",
+      "payload": {
+        "version": 3,
+        "entry": "switch(1001)",
+        "opener": 0,
+        "roles": {
+          "1001": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1509)"
+          },
+          "1509": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1011)"
+          },
+          "1011": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1505)"
+          },
+          "1505": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1001)"
+          }
+        },
+        "name": "入门循环 · 侦探 · 汀思黎"
+      }
+    },
+    {
+      "id": "starter-longwind",
+      "title": "入门循环 · 梭闪 · 菲斯",
+      "author": "发条雀 · SilverPinion",
+      "roles": [
+        "1001",
+        "1509",
+        "1013",
+        "1014"
+      ],
+      "tags": [
+        "入门",
+        "四人循环",
+        "官方模板"
+      ],
+      "version": "1.0.0",
+      "updated_at": "2026-12-31",
+      "sha256": "809ffcacbd7cd3b27808489a63d72383d3fdbaa374f2b4288ad65c2a09a36a5c",
+      "source_type": "native",
+      "description": "梭闪、菲斯入队的四人入门循环：雾宁、汀思黎、梭闪、菲斯依次出手。 编队：雾宁 / 汀思黎 / 梭闪 / 菲斯。",
+      "payload": {
+        "version": 3,
+        "entry": "switch(1001)",
+        "opener": 0,
+        "roles": {
+          "1001": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1509)"
+          },
+          "1509": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1013)"
+          },
+          "1013": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1014)"
+          },
+          "1014": {
+            "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1001)"
+          }
+        },
+        "name": "入门循环 · 梭闪 · 菲斯"
+      }
+    }
+  ]
+}

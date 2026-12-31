@@ -1,0 +1,33 @@
+{
+  "id": "starter-cinderella",
+  "title": "入门循环 · 灰姑娘 · 库拉蒂",
+  "author": "发条雀 · SilverPinion",
+  "tags": [
+    "入门",
+    "四人循环",
+    "官方模板"
+  ],
+  "version": "1.0.0",
+  "updated_at": "2026-12-31",
+  "description": "灰姑娘队四人入门循环：每位角色在技能与绝技亮起时优先释放，再接两次普攻并切到下一位。 编队：厄什栗 / 考狄莱 / 馨西亚二世 / 库拉蒂。",
+  "payload": {
+    "version": 3,
+    "entry": "switch(1501)",
+    "opener": 0,
+    "roles": {
+      "1501": {
+        "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1011)"
+      },
+      "1011": {
+        "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1505)"
+      },
+      "1505": {
+        "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1502)"
+      },
+      "1502": {
+        "script": "if_(E, E, wait(0.55)), if_(Q, Q, wait(0.8)), l_click, wait(0.22), l_click, wait(0.22), switch(1501)"
+      }
+    },
+    "name": "入门循环 · 灰姑娘 · 库拉蒂"
+  }
+}
