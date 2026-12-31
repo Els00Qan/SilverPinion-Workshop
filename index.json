@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:58:58Z",
+  "generated_at": "2026-12-31T04:03:38Z",
   "count": 3,
   "items": [
     {
@@ -104,7 +104,7 @@
       "updated_at": "2026-12-31",
       "sha256": "809ffcacbd7cd3b27808489a63d72383d3fdbaa374f2b4288ad65c2a09a36a5c",
       "source_type": "native",
-      "description": "梭闪、菲斯入队的四人入门循环：雾宁、汀思黎、梭闪、菲斯依次出手。 编队：雾宁 / 汀思黎 / 梭闪 / 菲斯。",
+      "description": "雾宁、汀思黎、梭闪、菲斯组成的四人入门循环：技能与绝技亮起时优先释放，再接两次普攻并切到下一位。",
       "payload": {
         "version": 3,
         "entry": "switch(1001)",
